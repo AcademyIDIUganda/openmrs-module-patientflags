@@ -13,11 +13,11 @@
                 patientId: ${patientId}
             }, function (response) {
                 if (!response) {
-                    ${ ui.message("coreapps.none ") };
+                    ${ ui.message("coreapps.none") };
                 } else {
                     try {
                          if (typeof response === "string") {
-                            jq("#flags").html(response.replace("{patientflags=", "").replace("}", ""));
+                             jq("#flags").html(response[""]);
                         } else {
                             jq("#flags").html(response.patientflags);
                         }
